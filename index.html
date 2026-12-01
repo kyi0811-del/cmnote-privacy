@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>센치노트 개인정보처리방침</title>
+<meta name="description" content="센치노트(CmNote) 앱의 개인정보처리방침입니다. 시행일 2026년 12월 1일.">
+<meta name="robots" content="index, follow">
+<style>
+  :root {
+    --accent: #0f766e;
+    --accent-soft: #e6f4f1;
+    --text: #1c2126;
+    --text-muted: #5b6570;
+    --line: #dfe5ea;
+    --bg: #f5f7f9;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #5fd0c2;
+      --accent-soft: #10312f;
+      --text: #e8edf1;
+      --text-muted: #a2adb8;
+      --line: #2c353d;
+      --bg: #14181c;
+      --card: #1b2026;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", "맑은 고딕", "Noto Sans KR", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  .page {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  header {
+    padding: 48px 0 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    color: var(--accent);
+  }
+  .brand::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    background: var(--accent);
+    display: inline-block;
+  }
+  h1 {
+    margin: 12px 0 8px;
+    font-size: 28px;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+  }
+  .effective {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  main { padding-top: 8px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 22px 6px;
+    margin-top: 18px;
+  }
+  .intro {
+    margin-top: 22px;
+    padding: 22px;
+    background: var(--accent-soft);
+    border: 0;
+    border-radius: 14px;
+  }
+  .intro p { margin: 0 0 10px; }
+  .intro p:last-child { margin-bottom: 0; }
+  h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  p { margin: 0 0 14px; }
+  ul {
+    margin: 0 0 16px;
+    padding-left: 18px;
+  }
+  li { margin-bottom: 6px; }
+  li:last-child { margin-bottom: 0; }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 1px;
+  }
+  a:hover { opacity: .8; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4px 0 16px;
+    font-size: 15px;
+  }
+  caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 13px;
+    color: var(--text-muted);
+    padding-bottom: 6px;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  thead th {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 14px;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--line);
+  }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody th {
+    font-weight: 700;
+    white-space: nowrap;
+    width: 26%;
+  }
+  .contact {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+    border: 0;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--text-muted);
+    text-align: center;
+  }
+  @media (max-width: 560px) {
+    body { font-size: 15px; padding: 0 14px 48px; }
+    header { padding: 32px 0 18px; }
+    h1 { font-size: 23px; }
+    section { padding: 18px 16px 4px; border-radius: 12px; }
+    .intro { padding: 18px 16px; }
+    h2 { font-size: 16px; }
+    table, thead, tbody, tr, td, th { display: block; width: 100%; }
+    thead { display: none; }
+    table { font-size: 15px; }
+    tbody tr {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 4px 0 8px;
+      margin-bottom: 10px;
+    }
+    tbody tr:last-child { margin-bottom: 16px; }
+    tbody th {
+      padding: 8px 12px 2px;
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: .01em;
+    }
+    tbody td {
+      border-bottom: 0;
+      padding: 2px 12px 4px;
+    }
+    tbody td + td {
+      padding-top: 6px;
+    }
+    tbody td + td::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 1px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <span class="brand">센치노트</span>
+    <h1>개인정보처리방침</h1>
+    <p class="effective">시행일: 2026년 12월 1일</p>
+  </header>
+
+  <main>
+    <div class="intro">
+      <p>센치노트(이하 "앱")는 시설·설비 현장의 사진 측정, 메모, 보고서 작성을 돕는 앱입니다.</p>
+      <p>앱은 이용자의 개인정보를 최소한으로 다루며, 앱에서 만든 기록은 기본적으로 이용자의 기기 안에만 저장됩니다.</p>
+    </div>
+
+    <section id="collect">
+      <h2>1. 앱이 처리하는 정보</h2>
+      <table>
+        <caption>처리하는 정보와 저장 위치</caption>
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">내용</th><th scope="col">저장 위치</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">사진</th>
+            <td data-label="내용">이용자가 촬영하거나 앨범에서 선택한 현장 사진</td>
+            <td data-label="저장 위치">기기 내부 앱 저장 공간</td>
+          </tr>
+          <tr>
+            <th scope="row">기록</th>
+            <td data-label="내용">이용자가 입력한 치수, 핀 메모, 구역·폴더 이름, 변경 내역</td>
+            <td data-label="저장 위치">기기 내부 앱 저장 공간</td>
+          </tr>
+          <tr>
+            <th scope="row">음성 메모</th>
+            <td data-label="내용">이용자가 직접 녹음한 음성 메모 파일</td>
+            <td data-label="저장 위치">기기 내부 앱 저장 공간</td>
+          </tr>
+          <tr>
+            <th scope="row">설정</th>
+            <td data-label="내용">무료/Pro 표시 상태, 화면 설정</td>
+            <td data-label="저장 위치">기기 내부 앱 저장 공간</td>
+          </tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>앱은 회원가입이나 로그인을 요구하지 않으며, 이름·전화번호·이메일·주소·위치를 수집하지 않습니다.</li>
+        <li>앱은 이용자의 사진첩에 접근해 사진을 불러오고, 완성된 보고서 이미지를 사진첩에 저장합니다. 이 과정에서 사진이 외부로 전송되지 않습니다.</li>
+        <li>보고서 공유는 이용자가 카카오톡 등 다른 앱을 직접 선택해 실행할 때만 이루어지며, 앱이 임의로 전송하지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section id="ai">
+      <h2>2. 선택 기능: AI 설비 판별</h2>
+      <ul>
+        <li>이용자가 AI 판별 기능을 사용하는 경우에만, 분석에 사용한 사진 1장이 분석을 위해 외부 AI 서비스(OpenAI 또는 Google Gemini)로 전송됩니다.</li>
+        <li>전송된 사진은 분석 결과를 만드는 목적으로만 사용되며, 앱 개발자는 해당 사진을 별도로 보관하지 않습니다.</li>
+        <li>외부 AI 서비스의 데이터 처리에 대해서는 각 제공자의 정책이 적용됩니다.
+          <ul>
+            <li>OpenAI: <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">https://openai.com/policies/privacy-policy</a></li>
+            <li>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          </ul>
+        </li>
+        <li>이 기능을 사용하지 않으면 사진은 기기 밖으로 나가지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>3. 권한</h2>
+      <table>
+        <caption>앱이 요청하는 권한</caption>
+        <thead>
+          <tr><th scope="col">권한</th><th scope="col">사용 목적</th><th scope="col">거부 시</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">카메라</th>
+            <td data-label="사용 목적">현장 사진 촬영</td>
+            <td data-label="거부 시">앨범 사진으로 대체 가능</td>
+          </tr>
+          <tr>
+            <th scope="row">사진 보관함(읽기)</th>
+            <td data-label="사용 목적">현장 사진 불러오기</td>
+            <td data-label="거부 시">카메라 촬영으로 대체 가능</td>
+          </tr>
+          <tr>
+            <th scope="row">사진 보관함(쓰기)</th>
+            <td data-label="사용 목적">완성된 보고서 이미지 저장</td>
+            <td data-label="거부 시">저장 기능만 사용 불가</td>
+          </tr>
+          <tr>
+            <th scope="row">마이크</th>
+            <td data-label="사용 목적">음성 메모 녹음</td>
+            <td data-label="거부 시">음성 메모 기능만 사용 불가</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>권한은 해당 기능을 처음 사용할 때 요청하며, 기기 설정에서 언제든지 끌 수 있습니다.</p>
+    </section>
+
+    <section id="retention">
+      <h2>4. 보관 기간과 삭제</h2>
+      <ul>
+        <li>기록과 사진은 이용자의 기기 안에만 저장되며, 앱에서 기록을 삭제하거나 앱을 삭제하면 함께 삭제됩니다.</li>
+        <li>앱 개발자는 이용자의 기록을 서버에 보관하지 않으므로, 별도로 삭제를 요청할 대상이 없습니다.</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>5. 제3자 제공·위탁</h2>
+      <ul>
+        <li>앱은 이용자의 기록을 판매하거나 제3자에게 제공하지 않습니다.</li>
+        <li>선택 기능(AI 설비 판별)을 사용할 때만 2항에 적힌 외부 AI 서비스로 사진이 전송됩니다.</li>
+        <li>앱은 현재 광고·분석 도구를 사용하지 않습니다. 추후 광고를 도입하는 경우 이 방침과 Google Play 데이터 보안 항목을 함께 갱신합니다.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>6. 아동의 개인정보</h2>
+      <ul>
+        <li>앱은 만 18세 이상 현장 실무자를 대상으로 하며, 아동의 개인정보를 알면서 수집하지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>7. 이용자의 권리</h2>
+      <ul>
+        <li>모든 기록은 이용자의 기기에 있으므로, 이용자는 앱 안에서 언제든지 열람·수정·삭제할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>8. 문의</h2>
+      <ul>
+        <li>이메일: <a class="contact" href="mailto:myobergame@naver.com">myobergame@naver.com</a></li>
+        <li>개발자: 베리벤</li>
+      </ul>
+    </section>
+
+    <section id="changes">
+      <h2>9. 방침의 변경</h2>
+      <ul>
+        <li>이 방침이 바뀌는 경우 이 페이지에 변경 내용과 시행일을 게시합니다.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    센치노트 개인정보처리방침 · 시행일 2026년 12월 1일
+  </footer>
+</div>
+</body>
+</html>
