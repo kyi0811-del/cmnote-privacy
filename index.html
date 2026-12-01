@@ -150,10 +150,6 @@
     white-space: nowrap;
     width: 18%;
   }
-  #collect tbody th { width: 14%; }
-  #collect tbody td:nth-child(3) { width: 30%; }
-  #permissions tbody th { width: 22%; }
-  #permissions tbody td:nth-child(3) { width: 30%; }
   .contact {
     display: inline-block;
     padding: 2px 8px;
@@ -170,6 +166,12 @@
     font-size: 13px;
     color: var(--text-muted);
     text-align: center;
+  }
+  @media (min-width: 561px) {
+    #collect tbody th { width: 14%; }
+    #collect tbody td:nth-child(3) { width: 30%; }
+    #permissions tbody th { width: 22%; }
+    #permissions tbody td:nth-child(3) { width: 30%; }
   }
   @media (max-width: 560px) {
     body { font-size: 15px; padding: 0 14px 48px; }
@@ -209,6 +211,7 @@
       color: var(--text-muted);
       margin-bottom: 1px;
     }
+    tbody th, tbody td { width: 100%; }
   }
 </style>
 </head>
